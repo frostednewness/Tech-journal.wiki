@@ -1,1 +1,0 @@
- I have built a virtual machine that was pretty easy to set up and very intuitive. The instruction's where perfectly clear from the start and the results are satisfactory. Also make sure when setting up from scratch that your vm doesn't take up so much physical memory(use what is recommended). 
