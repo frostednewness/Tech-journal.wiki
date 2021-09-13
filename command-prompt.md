@@ -1,0 +1,3 @@
+The command prompt was an interesting thing to look at, It can be challenging at times and complicated but overall it is a pretty good tool to have for tasks that you can not preform anywhere else. Like the tree command that displays the file directory in the command prompt, and the system info command displays information about the current system. 
+
+You can also use the set command to set or declare variables in the command prompt. 
