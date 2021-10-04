@@ -6,3 +6,6 @@ Starting up the machine was not that complicated, all you had to do was find the
 
 9/21/21
 In this lab I looked at all the processor information. I also learned how to view this information in the command prompt, we also looked at the information in the task manager. Both views where equally comprehensive. 
+
+10/4/21 
+Today I looked at the specs for the system hard drive. We examined how much capacity was on the drive, and how this capacity is maintained. I also learned about ssd's and their primary functions and how they are becoming the norm.  
