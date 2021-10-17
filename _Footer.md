@@ -1,11 +1,21 @@
-I have built a virtual machine that was pretty easy to set up and very intuitive. The instruction's where perfectly clear from the start and the results are satisfactory. Also make sure when setting up from scratch that your vm doesn't take up so much physical memory(use what is recommended). Also try to play around with the screen resolution so it will fit if you are in a full window.
+I have built a virtual machine that was pretty easy to set up and very intuitive. The instructions were perfectly clear from the start, and the results were satisfactory. Also, make sure when setting up from scratch that your VM doesn't take up so much physical memory(use what is recommended). Also, try to play around with the screen resolution to fit if you are in an entire window.
 
 9/13/21 
-Starting up the machine was not that complicated, all you had to do was find the file in the My PC section of the file explorer and then copy and paste to a folder you can easily locate. Once you do all of that you click open virtual machine and then you chose the file from earlier to select. Once the OS has started it will generally take a few minutes as it completes a series of updates, and then you are good to go. 
+Starting up the machine was not that complicated. All you had to do was find the file in the My PC section of the file explorer and then copy and paste it to a folder you could easily locate. Once you do all of that, you click the open virtual machine, and then you chose the file from earlier to select. Once the OS has started it will generally take a few minutes as it completes a series of updates, and then you are good to go. 
 
 
 9/21/21
-In this lab I looked at all the processor information. I also learned how to view this information in the command prompt, we also looked at the information in the task manager. Both views where equally comprehensive. 
+In this lab, I looked at all the processor information. I also learned how to view this information in the command prompt, we also looked at the information in the task manager. Both views were equally comprehensive. 
 
 10/4/21 
-Today I looked at the specs for the system hard drive. We examined how much capacity was on the drive, and how this capacity is maintained. I also learned about ssd's and their primary functions and how they are becoming the norm.  
+Today I looked at the specs for the system hard drive. We examined how much capacity was on the drive, and how this capacity is maintained. I also learned about SSD's and their primary functions and how they are becoming the norm.  
+
+Lab 6:
+The task that we did in lab 6 was to examine the properties of the system's hard drive. We also examined in the label how much information the hard drive could store in the command prompt with the "wmic logicaldisk get Size" which displays the total size of the disk. 
+
+Lab 5: 
+In this lab, we used volatility to inspect the system's memory dump to examine what information we could find. To execute a volatility program in the terminal you have to use the command "vol.exe  -f xp-laptop-2005-07-04-1430.img pslist". The "pslist" command displays the process running on the system. 
+The "hashdump" command displays memory inside processes. The "cmdline" displays a command line to analyze memory. The process of extracting a memory from a dump is to use the command "procdump" to extract and designate a place for the dump file. 
+
+Lab 4:
+In lab 4 we examined the information about our system processor in the task manager. To launch the task manager you have to press the keys CTRl+ALT+DEL which will take you to a menu where you will click task manager which will open the task manager window. The "wmic cpu" command is used to extract information about your processor in the command prompt. 
