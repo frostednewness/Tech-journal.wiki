@@ -1,7 +1,10 @@
 I have built a virtual machine that was pretty easy to set up and very intuitive. The instructions were perfectly clear from the start, and the results were satisfactory. Also, make sure when setting up from scratch that your VM doesn't take up so much physical memory(use what is recommended). Also, try to play around with the screen resolution to fit if you are in an entire window.
 
 9/13/21 
-Starting up the machine was not that complicated. All you had to do was find the file in the My PC section of the file explorer and then copy and paste it to a folder you could easily locate. Once you do all of that, you click the open virtual machine, and then you chose the file from earlier to select. Once the OS has started it will generally take a few minutes as it completes a series of updates, and then you are good to go. 
+Starting up the machine was not that complicated. All you had to do was find the file in the My PC section of the file explorer and then copy and paste it to a folder you could easily locate. Once you do all of that, you click the open virtual machine, and then you chose the file from earlier to select. Once the OS has started it will generally take a few minutes as it completes a series of updates, and then you are good to go.
+ 
+Lab 2a:
+
 
 
 9/21/21
