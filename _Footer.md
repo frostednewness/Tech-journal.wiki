@@ -22,3 +22,6 @@ The "hashdump" command displays memory inside processes. The "cmdline" displays 
 
 Lab 4:
 In lab 4 we examined the information about our system processor in the task manager. To launch the task manager you have to press the keys CTRl+ALT+DEL which will take you to a menu where you will click task manager which will open the task manager window. The "wmic cpu" command is used to extract information about your processor in the command prompt. 
+
+Lab 8:
+The whole point of the lab was to use and familiarize myself with the system internals tools and examine certain processes. Private Bytes are the actual bytes allocated by your app, including pagefile usage. in general, private bytes are the overall committed memory. while the working set refers to the memory that is backed by RAM. To run the du program you have to type into the command prompt and to run the -c -l commands you have to initialize it in the command prompt and it will display a set of options. 
