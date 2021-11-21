@@ -25,3 +25,12 @@ In lab 4 we examined the information about our system processor in the task mana
 
 Lab 8:
 The whole point of the lab was to use and familiarize myself with the system internals tools and examine certain processes. Private Bytes are the actual bytes allocated by your app, including pagefile usage. in general, private bytes are the overall committed memory. while the working set refers to the memory that is backed by RAM. To run the du program you have to type into the command prompt and to run the -c -l commands you have to initialize it in the command prompt and it will display a set of options. 
+
+Lab 9: 
+In this lab, we thoroughly examined all the accessibility options our machines had to offer. To adjust the text size in windows you have to go into settings and go into text and there you will see the text size preferences. If you want to use the color filter options you have to again go into settings and select accessibility and go to the color filter menu. To turn on the sticky keys feature the simple way to do that is to hit the shift key 5 times and hit yes when the menu pops up to turn on the sticky keys. \
+
+Lab 10A:
+In this lab we were looking at network and system internal tools.  to use the ping, nslookup, and traceroute commands you have to type them into the command prompt with their appropriate phrases. Ping allows you to ping a server or website to display information. Nslookup is used to obtain the mapping between domain name and IP address, or other DNS records. traceroute is a route trace protocol in the command prompt. 
+
+Lab 10b:
+What we did in this lab is look at TCP view. To run this and whois you must put in the command prompt and use the server address or name when typing up the command. 
