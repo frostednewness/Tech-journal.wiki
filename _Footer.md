@@ -36,3 +36,4 @@ Lab 10b:
 What we did in this lab is look at TCP view. To run this and whois you must put in the command prompt and use the server address or name when typing up the command. 
 
 Lab 11b: 
+IN this lab we looked at the command prompt for Linux and how to use the commands in the prompt. To use the man command is used to display all the commands that can be used in the terminal. The sudo command is used to run programs as another user. The Grep command is used as a file utitliy. 
