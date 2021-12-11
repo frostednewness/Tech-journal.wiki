@@ -37,3 +37,9 @@ What we did in this lab is look at TCP view. To run this and whois you must put 
 
 Lab 11b: 
 IN this lab we looked at the command prompt for Linux and how to use the commands in the prompt. To use the man command is used to display all the commands that can be used in the terminal. The sudo command is used to run programs as another user. The Grep command is used as a file utitliy. 
+
+Lab 12: 
+In this lab we practice scripting for the PowerShell console to collect forensic data from our virtual machine. To run the PowerShell program you must go into the start menu and go into the windows accessories folder and select the program. To set an execution policy you must type executionPolicy and then specify what you want the policy to be. 
+
+Lab 13a:
+What we did in this lab was examine and edit user account polices. To access these polices you must type secpol.msc and press enter to display the user account polices of the machine. To Display these polices you must go Under Security Settings of the console tree, do one of the following: Click Account Policies to edit the Password Policy or Account Lockout Policy. To set a password lockout you must go under settings and look for passwords to modify the polices. 
