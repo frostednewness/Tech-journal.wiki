@@ -43,3 +43,6 @@ In this lab we practice scripting for the PowerShell console to collect forensic
 
 Lab 13a:
 What we did in this lab was examine and edit user account polices. To access these polices you must type secpol.msc and press enter to display the user account polices of the machine. To Display these polices you must go Under Security Settings of the console tree, do one of the following: Click Account Policies to edit the Password Policy or Account Lockout Policy. To set a password lockout you must go under settings and look for passwords to modify the polices. 
+
+Lab 13b: 
+What we did in this lab was mess wit Linux file permissions for all files and there directories. To display the file permission's you must type ls -l in the console to display this information about the file. To use the chmod command you must type chmod into the console and then type the file permission you want to change. To us the chown command you must type in chown and then list the file you want to change the ownership and permission of. After you do this you can verify the new ownership with the ls -l filename command.
